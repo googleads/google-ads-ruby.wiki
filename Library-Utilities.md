@@ -6,7 +6,7 @@ All of these utilities are accessible via the GoogleAdsClient, which is your ent
 
 In the Google Ads API, updates are done using a field mask. The field mask lists all the fields you intend to change with the update, and any specified fields that are not in the field mask will be ignored, even if sent to the server. You could create a field mask manually, by creating a `Google::Protobuf::FieldMask`, making an array populated with the names of all the fields you intend to change, and then assigning that to the field mask's `path` field.
 
-If you prefer, you could use our built in field mask utility, which hides a lot of the specific details and allows you to just make changes as normal and have a populated field mask at the end.
+If you prefer, you could use our built in field mask utility, which hides a lot of the specific details and allows you to generate field masks automatically by monitoring the changes you make to the entity's fields.
 
 Here's an example for updating a campaign:
 
